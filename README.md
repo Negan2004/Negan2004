@@ -84,13 +84,7 @@ I'm a postgraduate student interested in backend development and building practi
 
 ---
 
-## 🐍 Contribution Snake
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Negan2004/Negan2004/output/snake.svg" alt="GitHub contribution snake animation" width="100%" />
-
-</div>
 
 ---
 
