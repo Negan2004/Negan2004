@@ -58,29 +58,10 @@ I'm a postgraduate student interested in backend development and building practi
 
 ---
 
-## 🚀 Featured Project
 
-<div align="center">
-
-### 🟣 LaunchPad
-
-**A developer community and college project platform.**
-
-*Build. Track. Verify. Showcase.*
-
-[![Explore LaunchPad](https://img.shields.io/badge/Explore_LaunchPad-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Negan2004/LaunchPad)
-
-</div>
 
 ---
 
-## 📈 My GitHub Journey
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Negan2004&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-
-</div>
 
 ---
 
