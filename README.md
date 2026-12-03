@@ -58,15 +58,6 @@ I'm a postgraduate student interested in backend development and building practi
 
 ---
 
-
-
----
-
-
----
-
-
-
 ---
 
 ## 🎬 Beyond Code — A Film Buff
