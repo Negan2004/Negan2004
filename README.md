@@ -58,8 +58,6 @@ I'm a postgraduate student interested in backend development and building practi
 
 ---
 
----
-
 ## 🎬 Beyond Code — A Film Buff
 
 Movies are another part of my creative world. I share cinema-related content through my Instagram and Pinterest profiles.
